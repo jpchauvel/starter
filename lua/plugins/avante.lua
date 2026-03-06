@@ -1,5 +1,6 @@
 return {
   "yetone/avante.nvim",
+  enabled = false,
   event = "VeryLazy",
   version = false, -- Never set this value to "*"! Never!
   --version = "0.0.23", -- Never set this value to "*"! Never!
