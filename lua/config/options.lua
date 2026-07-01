@@ -5,6 +5,7 @@
 vim.g.lazyvim_picker = "telescope"
 vim.lsp.inlay_hint.enable(true)
 vim.g.autoformat = false
+vim.opt.termsync = false
 
 vim.g.lazyvim_python_lsp = "basedpyright"
 vim.diagnostic.config({ virtual_text = false })
